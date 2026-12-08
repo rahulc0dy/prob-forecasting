@@ -1,0 +1,19 @@
+# E3: detector x drift-type benchmark. Scenarios are fixed here BEFORE thresholds are calibrated;
+# "phase" is held out: no detector was designed for a weekly-pattern shift.
+seed_offsets: {calibration: 100000, evaluation: 200000, null_evaluation: 300000}
+n_reps: 100            # per (type, magnitude)
+n_null_calibration: 200
+n_null_evaluation: 200
+length: 1000           # days per simulated series
+fit_days: 600          # AR fitted on days [0, 600); monitoring starts at day 600
+change_window: [760, 860]
+post_window: 100       # detection must happen within this many days of the change
+target_fa_per_1000: 1.0
+threshold_multipliers: [0.8, 1.0, 1.25]
+scenarios:
+  abrupt:    [{magnitude: -0.15}, {magnitude: -0.35}]
+  gradual:   [{magnitude: -0.3, duration: 60}, {magnitude: -0.5, duration: 60}]
+  seasonal:  [{weekend: 0.1}, {weekend: 0.25}]
+  recurring: [{magnitude: 0.2, "on": 14, "off": 14, cycles: 4}, {magnitude: 0.4, "on": 14, "off": 14, cycles: 4}]
+  variance:  [{factor: 1.5}, {factor: 2.5}]
+  phase:     [{shift: 1}, {shift: 3}]

@@ -1,0 +1,221 @@
+  tune lgbm {'num_leaves': 63, 'learning_rate': 0.05, 'min_data_in_leaf': 50, 'feature_fraction': 0.6} -> scaled CRPS 0.4969
+  tune lgbm {'num_leaves': 15, 'learning_rate': 0.03, 'min_data_in_leaf': 20, 'feature_fraction': 0.6} -> scaled CRPS 0.4965
+  tune lgbm {'num_leaves': 15, 'learning_rate': 0.1, 'min_data_in_leaf': 50, 'feature_fraction': 1.0} -> scaled CRPS 0.4946
+  tune lgbm {'num_leaves': 31, 'learning_rate': 0.05, 'min_data_in_leaf': 100, 'feature_fraction': 1.0} -> scaled CRPS 0.4859
+  tune lgbm {'num_leaves': 31, 'learning_rate': 0.05, 'min_data_in_leaf': 50, 'feature_fraction': 1.0} -> scaled CRPS 0.4848
+  tune lgbm {'num_leaves': 15, 'learning_rate': 0.1, 'min_data_in_leaf': 100, 'feature_fraction': 0.6} -> scaled CRPS 0.4963
+  tune dlinear {'lr': 0.001, 'd': 32, 'lookback': 56} -> scaled CRPS 0.5141
+  tune dlinear {'lr': 0.0003, 'd': 32, 'lookback': 112} -> scaled CRPS 0.5122
+  tune dlinear {'lr': 0.003, 'd': 8, 'lookback': 28} -> scaled CRPS 0.5188
+  tune dlinear {'lr': 0.003, 'd': 8, 'lookback': 56} -> scaled CRPS 0.5168
+  tune dlinear {'lr': 0.0003, 'd': 8, 'lookback': 56} -> scaled CRPS 0.5131
+  tune dlinear {'lr': 0.001, 'd': 16, 'lookback': 28} -> scaled CRPS 0.5123
+  tune lstm {'lr': 0.0003, 'hidden': 32, 'd': 8, 'lookback': 56, 'dropout': 0.1} -> scaled CRPS 0.5139
+  tune lstm {'lr': 0.001, 'hidden': 32, 'd': 16, 'lookback': 56, 'dropout': 0.1} -> scaled CRPS 0.5095
+  tune lstm {'lr': 0.001, 'hidden': 128, 'd': 32, 'lookback': 56, 'dropout': 0.1} -> scaled CRPS 0.5094
+  tune lstm {'lr': 0.003, 'hidden': 128, 'd': 16, 'lookback': 56, 'dropout': 0.2} -> scaled CRPS 0.5099
+  tune lstm {'lr': 0.003, 'hidden': 64, 'd': 32, 'lookback': 28, 'dropout': 0.1} -> scaled CRPS 0.5063
+  tune lstm {'lr': 0.003, 'hidden': 128, 'd': 16, 'lookback': 28, 'dropout': 0.0} -> scaled CRPS 0.5029
+[synthetic/val] naive seed 0: 534 origins
+  naive: origin 2019-12-31 (1/534)
+  naive: origin 2020-04-09 (101/534)
+  naive: origin 2020-07-18 (201/534)
+  naive: origin 2020-10-26 (301/534)
+  naive: origin 2021-02-03 (401/534)
+  naive: origin 2021-05-14 (501/534)
+[synthetic/val] seasonal_naive seed 0: 534 origins
+  seasonal_naive: origin 2019-12-31 (1/534)
+  seasonal_naive: origin 2020-04-09 (101/534)
+  seasonal_naive: origin 2020-07-18 (201/534)
+  seasonal_naive: origin 2020-10-26 (301/534)
+  seasonal_naive: origin 2021-02-03 (401/534)
+  seasonal_naive: origin 2021-05-14 (501/534)
+[synthetic/val] ar seed 0: 534 origins
+  ar: origin 2019-12-31 (1/534)
+  ar: origin 2020-04-09 (101/534)
+  ar: origin 2020-07-18 (201/534)
+  ar: origin 2020-10-26 (301/534)
+  ar: origin 2021-02-03 (401/534)
+  ar: origin 2021-05-14 (501/534)
+[synthetic/val] kalman seed 0: 534 origins
+  kalman: origin 2019-12-31 (1/534)
+  kalman: origin 2020-04-09 (101/534)
+  kalman: origin 2020-07-18 (201/534)
+  kalman: origin 2020-10-26 (301/534)
+  kalman: origin 2021-02-03 (401/534)
+  kalman: origin 2021-05-14 (501/534)
+[synthetic/val] ets seed 0: 534 origins
+  ets: origin 2019-12-31 (1/534)
+  ets: origin 2020-04-09 (101/534)
+  ets: origin 2020-07-18 (201/534)
+  ets: origin 2020-10-26 (301/534)
+  ets: origin 2021-02-03 (401/534)
+  ets: origin 2021-05-14 (501/534)
+[synthetic/val] lgbm_point seed 0: 534 origins
+  lgbm_point: origin 2019-12-31 (1/534)
+  lgbm_point: origin 2020-04-09 (101/534)
+  lgbm_point: origin 2020-07-18 (201/534)
+  lgbm_point: origin 2020-10-26 (301/534)
+  lgbm_point: origin 2021-02-03 (401/534)
+  lgbm_point: origin 2021-05-14 (501/534)
+[synthetic/val] lgbm_point seed 1: 534 origins
+  lgbm_point: origin 2019-12-31 (1/534)
+  lgbm_point: origin 2020-04-09 (101/534)
+  lgbm_point: origin 2020-07-18 (201/534)
+  lgbm_point: origin 2020-10-26 (301/534)
+  lgbm_point: origin 2021-02-03 (401/534)
+  lgbm_point: origin 2021-05-14 (501/534)
+[synthetic/val] lgbm_point seed 2: 534 origins
+  lgbm_point: origin 2019-12-31 (1/534)
+  lgbm_point: origin 2020-04-09 (101/534)
+  lgbm_point: origin 2020-07-18 (201/534)
+  lgbm_point: origin 2020-10-26 (301/534)
+  lgbm_point: origin 2021-02-03 (401/534)
+  lgbm_point: origin 2021-05-14 (501/534)
+[synthetic/val] lgbm_quantile seed 0: 534 origins
+  lgbm_quantile: origin 2019-12-31 (1/534)
+  lgbm_quantile: origin 2020-04-09 (101/534)
+  lgbm_quantile: origin 2020-07-18 (201/534)
+  lgbm_quantile: origin 2020-10-26 (301/534)
+  lgbm_quantile: origin 2021-02-03 (401/534)
+  lgbm_quantile: origin 2021-05-14 (501/534)
+[synthetic/val] lgbm_quantile seed 1: 534 origins
+  lgbm_quantile: origin 2019-12-31 (1/534)
+  lgbm_quantile: origin 2020-04-09 (101/534)
+  lgbm_quantile: origin 2020-07-18 (201/534)
+  lgbm_quantile: origin 2020-10-26 (301/534)
+  lgbm_quantile: origin 2021-02-03 (401/534)
+  lgbm_quantile: origin 2021-05-14 (501/534)
+[synthetic/val] lgbm_quantile seed 2: 534 origins
+  lgbm_quantile: origin 2019-12-31 (1/534)
+  lgbm_quantile: origin 2020-04-09 (101/534)
+  lgbm_quantile: origin 2020-07-18 (201/534)
+  lgbm_quantile: origin 2020-10-26 (301/534)
+  lgbm_quantile: origin 2021-02-03 (401/534)
+  lgbm_quantile: origin 2021-05-14 (501/534)
+[synthetic/val] dlinear_mse seed 0: 534 origins
+  dlinear_mse: origin 2019-12-31 (1/534)
+  dlinear_mse: origin 2020-04-09 (101/534)
+  dlinear_mse: origin 2020-07-18 (201/534)
+  dlinear_mse: origin 2020-10-26 (301/534)
+  dlinear_mse: origin 2021-02-03 (401/534)
+  dlinear_mse: origin 2021-05-14 (501/534)
+[synthetic/val] dlinear_mse seed 1: 534 origins
+  dlinear_mse: origin 2019-12-31 (1/534)
+  dlinear_mse: origin 2020-04-09 (101/534)
+  dlinear_mse: origin 2020-07-18 (201/534)
+  dlinear_mse: origin 2020-10-26 (301/534)
+  dlinear_mse: origin 2021-02-03 (401/534)
+  dlinear_mse: origin 2021-05-14 (501/534)
+[synthetic/val] dlinear_mse seed 2: 534 origins
+  dlinear_mse: origin 2019-12-31 (1/534)
+  dlinear_mse: origin 2020-04-09 (101/534)
+  dlinear_mse: origin 2020-07-18 (201/534)
+  dlinear_mse: origin 2020-10-26 (301/534)
+  dlinear_mse: origin 2021-02-03 (401/534)
+  dlinear_mse: origin 2021-05-14 (501/534)
+[synthetic/val] dlinear_gaussian seed 0: 534 origins
+  dlinear_gaussian: origin 2019-12-31 (1/534)
+  dlinear_gaussian: origin 2020-04-09 (101/534)
+  dlinear_gaussian: origin 2020-07-18 (201/534)
+  dlinear_gaussian: origin 2020-10-26 (301/534)
+  dlinear_gaussian: origin 2021-02-03 (401/534)
+  dlinear_gaussian: origin 2021-05-14 (501/534)
+[synthetic/val] dlinear_gaussian seed 1: 534 origins
+  dlinear_gaussian: origin 2019-12-31 (1/534)
+  dlinear_gaussian: origin 2020-04-09 (101/534)
+  dlinear_gaussian: origin 2020-07-18 (201/534)
+  dlinear_gaussian: origin 2020-10-26 (301/534)
+  dlinear_gaussian: origin 2021-02-03 (401/534)
+  dlinear_gaussian: origin 2021-05-14 (501/534)
+[synthetic/val] dlinear_gaussian seed 2: 534 origins
+  dlinear_gaussian: origin 2019-12-31 (1/534)
+  dlinear_gaussian: origin 2020-04-09 (101/534)
+  dlinear_gaussian: origin 2020-07-18 (201/534)
+  dlinear_gaussian: origin 2020-10-26 (301/534)
+  dlinear_gaussian: origin 2021-02-03 (401/534)
+  dlinear_gaussian: origin 2021-05-14 (501/534)
+[synthetic/val] dlinear_quantile seed 0: 534 origins
+  dlinear_quantile: origin 2019-12-31 (1/534)
+  dlinear_quantile: origin 2020-04-09 (101/534)
+  dlinear_quantile: origin 2020-07-18 (201/534)
+  dlinear_quantile: origin 2020-10-26 (301/534)
+  dlinear_quantile: origin 2021-02-03 (401/534)
+  dlinear_quantile: origin 2021-05-14 (501/534)
+[synthetic/val] dlinear_quantile seed 1: 534 origins
+  dlinear_quantile: origin 2019-12-31 (1/534)
+  dlinear_quantile: origin 2020-04-09 (101/534)
+  dlinear_quantile: origin 2020-07-18 (201/534)
+  dlinear_quantile: origin 2020-10-26 (301/534)
+  dlinear_quantile: origin 2021-02-03 (401/534)
+  dlinear_quantile: origin 2021-05-14 (501/534)
+[synthetic/val] dlinear_quantile seed 2: 534 origins
+  dlinear_quantile: origin 2019-12-31 (1/534)
+  dlinear_quantile: origin 2020-04-09 (101/534)
+  dlinear_quantile: origin 2020-07-18 (201/534)
+  dlinear_quantile: origin 2020-10-26 (301/534)
+  dlinear_quantile: origin 2021-02-03 (401/534)
+  dlinear_quantile: origin 2021-05-14 (501/534)
+[synthetic/val] lstm_mse seed 0: 534 origins
+  lstm_mse: origin 2019-12-31 (1/534)
+  lstm_mse: origin 2020-04-09 (101/534)
+  lstm_mse: origin 2020-07-18 (201/534)
+  lstm_mse: origin 2020-10-26 (301/534)
+  lstm_mse: origin 2021-02-03 (401/534)
+  lstm_mse: origin 2021-05-14 (501/534)
+[synthetic/val] lstm_mse seed 1: 534 origins
+  lstm_mse: origin 2019-12-31 (1/534)
+  lstm_mse: origin 2020-04-09 (101/534)
+  lstm_mse: origin 2020-07-18 (201/534)
+  lstm_mse: origin 2020-10-26 (301/534)
+  lstm_mse: origin 2021-02-03 (401/534)
+  lstm_mse: origin 2021-05-14 (501/534)
+[synthetic/val] lstm_mse seed 2: 534 origins
+  lstm_mse: origin 2019-12-31 (1/534)
+  lstm_mse: origin 2020-04-09 (101/534)
+  lstm_mse: origin 2020-07-18 (201/534)
+  lstm_mse: origin 2020-10-26 (301/534)
+  lstm_mse: origin 2021-02-03 (401/534)
+  lstm_mse: origin 2021-05-14 (501/534)
+[synthetic/val] lstm_gaussian seed 0: 534 origins
+  lstm_gaussian: origin 2019-12-31 (1/534)
+  lstm_gaussian: origin 2020-04-09 (101/534)
+  lstm_gaussian: origin 2020-07-18 (201/534)
+  lstm_gaussian: origin 2020-10-26 (301/534)
+  lstm_gaussian: origin 2021-02-03 (401/534)
+  lstm_gaussian: origin 2021-05-14 (501/534)
+[synthetic/val] lstm_gaussian seed 1: 534 origins
+  lstm_gaussian: origin 2019-12-31 (1/534)
+  lstm_gaussian: origin 2020-04-09 (101/534)
+  lstm_gaussian: origin 2020-07-18 (201/534)
+  lstm_gaussian: origin 2020-10-26 (301/534)
+  lstm_gaussian: origin 2021-02-03 (401/534)
+  lstm_gaussian: origin 2021-05-14 (501/534)
+[synthetic/val] lstm_gaussian seed 2: 534 origins
+  lstm_gaussian: origin 2019-12-31 (1/534)
+  lstm_gaussian: origin 2020-04-09 (101/534)
+  lstm_gaussian: origin 2020-07-18 (201/534)
+  lstm_gaussian: origin 2020-10-26 (301/534)
+  lstm_gaussian: origin 2021-02-03 (401/534)
+  lstm_gaussian: origin 2021-05-14 (501/534)
+[synthetic/val] lstm_quantile seed 0: 534 origins
+  lstm_quantile: origin 2019-12-31 (1/534)
+  lstm_quantile: origin 2020-04-09 (101/534)
+  lstm_quantile: origin 2020-07-18 (201/534)
+  lstm_quantile: origin 2020-10-26 (301/534)
+  lstm_quantile: origin 2021-02-03 (401/534)
+  lstm_quantile: origin 2021-05-14 (501/534)
+[synthetic/val] lstm_quantile seed 1: 534 origins
+  lstm_quantile: origin 2019-12-31 (1/534)
+  lstm_quantile: origin 2020-04-09 (101/534)
+  lstm_quantile: origin 2020-07-18 (201/534)
+  lstm_quantile: origin 2020-10-26 (301/534)
+  lstm_quantile: origin 2021-02-03 (401/534)
+  lstm_quantile: origin 2021-05-14 (501/534)
+[synthetic/val] lstm_quantile seed 2: 534 origins
+  lstm_quantile: origin 2019-12-31 (1/534)
+  lstm_quantile: origin 2020-04-09 (101/534)
+  lstm_quantile: origin 2020-07-18 (201/534)
+  lstm_quantile: origin 2020-10-26 (301/534)
+  lstm_quantile: origin 2021-02-03 (401/534)
+  lstm_quantile: origin 2021-05-14 (501/534)
