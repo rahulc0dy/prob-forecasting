@@ -1,0 +1,29 @@
+# City of Melbourne pedestrian counts (CC BY): 2015-2022, ~23 sensors, COVID-19 lockdowns in 2020-2021.
+dataset:
+  name: melbourne
+  start: "2015-01-01"
+  end: "2022-10-31"
+  min_coverage: 0.95
+splits: {train_end: "2018-12-31", val_end: "2020-12-31", test_end: "2022-10-31"}
+horizon: 14
+refit_every: 91
+seeds: [0, 1, 2]
+tuning: {trials: 6, stride: 7, seed: 0}
+models:
+  - {name: naive, kind: naive}
+  - {name: seasonal_naive, kind: seasonal_naive}
+  - {name: ar, kind: ar}
+  - {name: kalman, kind: kalman}
+  - {name: ets, kind: ets}
+  - {name: lgbm_point, kind: lgbm, mode: point, tune: lgbm}
+  - {name: lgbm_quantile, kind: lgbm, mode: quantile, tune: lgbm}
+  - {name: dlinear_mse, kind: deep, arch: dlinear, head: mse, tune: dlinear}
+  - {name: dlinear_gaussian, kind: deep, arch: dlinear, head: gaussian, tune: dlinear}
+  - {name: dlinear_quantile, kind: deep, arch: dlinear, head: quantile, tune: dlinear}
+  - {name: lstm_mse, kind: deep, arch: lstm, head: mse, tune: lstm}
+  - {name: lstm_gaussian, kind: deep, arch: lstm, head: gaussian, tune: lstm}
+  - {name: lstm_quantile, kind: deep, arch: lstm, head: quantile, tune: lstm}
+search_spaces:
+  lgbm: {num_leaves: [15, 31, 63], learning_rate: [0.03, 0.05, 0.1], min_data_in_leaf: [20, 50, 100], feature_fraction: [0.6, 0.8, 1.0]}
+  dlinear: {lr: [0.0003, 0.001, 0.003], d: [8, 16, 32], lookback: [28, 56, 112]}
+  lstm: {lr: [0.0003, 0.001, 0.003], hidden: [32, 64, 128], d: [8, 16, 32], lookback: [28, 56], dropout: [0.0, 0.1, 0.2]}

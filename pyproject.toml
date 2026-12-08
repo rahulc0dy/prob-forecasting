@@ -8,14 +8,26 @@ authors = [
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "holidays>=0.110",
+    "lightgbm>=4.7.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.4",
     "pandas>=3.1.0",
+    "pyarrow>=26.0.1",
+    "pyyaml>=6.0.3",
     "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "statsmodels>=0.15.0",
+    "typer>=0.29.3",
 ]
 
 [project.scripts]
 forecast = "forecast.cli:main"
+
+[project.optional-dependencies]
+deep = [
+    "torch>=2.15.0",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -25,6 +37,7 @@ line-length = 100
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905", "E501"]  # zip(strict=) noise; the formatter owns code width, long docstring lines allowed
 
 [build-system]
 requires = ["uv_build>=0.13.6,<0.14.0"]

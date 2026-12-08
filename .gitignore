@@ -15,4 +15,5 @@ data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 runs/
+experiments/runs/
 .ipynb_checkpoints/

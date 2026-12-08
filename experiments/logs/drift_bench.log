@@ -1,0 +1,13 @@
+thresholds: {'cusum_mean': 6.33, 'page_hinkley': 19.101, 'ewma': 3.169, 'cusum_scale': 17.19, 'ks_pit': 1.666, 'ks_input_raw': 2.028, 'psi_input_raw': 2.841, 'ks_input_deseason': 1.352}
+  abrupt/small done (41s)
+  abrupt/large done (49s)
+  gradual/small done (58s)
+  gradual/large done (66s)
+  seasonal/small done (74s)
+  seasonal/large done (82s)
+  recurring/small done (92s)
+  recurring/large done (101s)
+  variance/small done (109s)
+  variance/large done (117s)
+  phase/small done (126s)
+  phase/large done (135s)

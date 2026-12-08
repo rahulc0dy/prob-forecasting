@@ -1,0 +1,222 @@
+{
+  "best": {
+    "lgbm": {
+      "num_leaves": 31,
+      "learning_rate": 0.05,
+      "min_data_in_leaf": 50,
+      "feature_fraction": 1.0
+    },
+    "dlinear": {
+      "lr": 0.0003,
+      "d": 32,
+      "lookback": 112
+    },
+    "lstm": {
+      "lr": 0.003,
+      "hidden": 128,
+      "d": 16,
+      "lookback": 28,
+      "dropout": 0.0
+    }
+  },
+  "trials": [
+    {
+      "space": "lgbm",
+      "params": {
+        "num_leaves": 63,
+        "learning_rate": 0.05,
+        "min_data_in_leaf": 50,
+        "feature_fraction": 0.6
+      },
+      "scrps": 0.4969389466118803,
+      "seconds": 9.750910365999516
+    },
+    {
+      "space": "lgbm",
+      "params": {
+        "num_leaves": 15,
+        "learning_rate": 0.03,
+        "min_data_in_leaf": 20,
+        "feature_fraction": 0.6
+      },
+      "scrps": 0.49649969935121413,
+      "seconds": 24.04099640900131
+    },
+    {
+      "space": "lgbm",
+      "params": {
+        "num_leaves": 15,
+        "learning_rate": 0.1,
+        "min_data_in_leaf": 50,
+        "feature_fraction": 1.0
+      },
+      "scrps": 0.4945549856877137,
+      "seconds": 4.75143235699943
+    },
+    {
+      "space": "lgbm",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.05,
+        "min_data_in_leaf": 100,
+        "feature_fraction": 1.0
+      },
+      "scrps": 0.4859459440424641,
+      "seconds": 5.750631066999631
+    },
+    {
+      "space": "lgbm",
+      "params": {
+        "num_leaves": 31,
+        "learning_rate": 0.05,
+        "min_data_in_leaf": 50,
+        "feature_fraction": 1.0
+      },
+      "scrps": 0.48475903485877686,
+      "seconds": 5.3662202049999905
+    },
+    {
+      "space": "lgbm",
+      "params": {
+        "num_leaves": 15,
+        "learning_rate": 0.1,
+        "min_data_in_leaf": 100,
+        "feature_fraction": 0.6
+      },
+      "scrps": 0.4962944040636274,
+      "seconds": 5.038188189999346
+    },
+    {
+      "space": "dlinear",
+      "params": {
+        "lr": 0.001,
+        "d": 32,
+        "lookback": 56
+      },
+      "scrps": 0.5141444153382578,
+      "seconds": 4.1464326410005015
+    },
+    {
+      "space": "dlinear",
+      "params": {
+        "lr": 0.0003,
+        "d": 32,
+        "lookback": 112
+      },
+      "scrps": 0.512175620234789,
+      "seconds": 3.5006717249998474
+    },
+    {
+      "space": "dlinear",
+      "params": {
+        "lr": 0.003,
+        "d": 8,
+        "lookback": 28
+      },
+      "scrps": 0.5187556524261704,
+      "seconds": 2.403893884000354
+    },
+    {
+      "space": "dlinear",
+      "params": {
+        "lr": 0.003,
+        "d": 8,
+        "lookback": 56
+      },
+      "scrps": 0.5168131205951837,
+      "seconds": 1.5147009030006302
+    },
+    {
+      "space": "dlinear",
+      "params": {
+        "lr": 0.0003,
+        "d": 8,
+        "lookback": 56
+      },
+      "scrps": 0.5130777975419373,
+      "seconds": 5.044859530000394
+    },
+    {
+      "space": "dlinear",
+      "params": {
+        "lr": 0.001,
+        "d": 16,
+        "lookback": 28
+      },
+      "scrps": 0.5123305825193661,
+      "seconds": 1.9173144409996894
+    },
+    {
+      "space": "lstm",
+      "params": {
+        "lr": 0.0003,
+        "hidden": 32,
+        "d": 8,
+        "lookback": 56,
+        "dropout": 0.1
+      },
+      "scrps": 0.5139009094999439,
+      "seconds": 10.75705406599991
+    },
+    {
+      "space": "lstm",
+      "params": {
+        "lr": 0.001,
+        "hidden": 32,
+        "d": 16,
+        "lookback": 56,
+        "dropout": 0.1
+      },
+      "scrps": 0.5095043284295839,
+      "seconds": 7.048654214000635
+    },
+    {
+      "space": "lstm",
+      "params": {
+        "lr": 0.001,
+        "hidden": 128,
+        "d": 32,
+        "lookback": 56,
+        "dropout": 0.1
+      },
+      "scrps": 0.5093983925799068,
+      "seconds": 25.64046211599998
+    },
+    {
+      "space": "lstm",
+      "params": {
+        "lr": 0.003,
+        "hidden": 128,
+        "d": 16,
+        "lookback": 56,
+        "dropout": 0.2
+      },
+      "scrps": 0.509857222283438,
+      "seconds": 21.168422238000858
+    },
+    {
+      "space": "lstm",
+      "params": {
+        "lr": 0.003,
+        "hidden": 64,
+        "d": 32,
+        "lookback": 28,
+        "dropout": 0.1
+      },
+      "scrps": 0.5063064454657323,
+      "seconds": 3.288898559001609
+    },
+    {
+      "space": "lstm",
+      "params": {
+        "lr": 0.003,
+        "hidden": 128,
+        "d": 16,
+        "lookback": 28,
+        "dropout": 0.0
+      },
+      "scrps": 0.5028742651509054,
+      "seconds": 22.928421634000188
+    }
+  ]
+}
